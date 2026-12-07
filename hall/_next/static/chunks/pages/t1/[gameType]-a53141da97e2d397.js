@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4438],{6125:(_,e,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/t1/[gameType]",function(){return u(6480)}])},6480:(_,e,u)=>{"use strict";u.r(e),u.d(e,{__N_SSG:()=>s,default:()=>t});var n=u(2132),s=!0;let t=n.A}},_=>{_.O(0,[3599,7749,6922,2132,636,6593,8792],()=>_(_.s=6125)),_N_E=_.O()}]);

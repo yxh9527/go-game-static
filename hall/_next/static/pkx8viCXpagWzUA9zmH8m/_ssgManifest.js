@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[gameType]","\u002F[gameType]\u002F[subGameType]","\u002Fgame\u002F1001\u002F[type]","\u002Fgame\u002F[type]","\u002Ft1\u002F[gameType]","\u002Ft1\u002F[gameType]\u002F[subGameType]","\u002Ft1\u002Fgame\u002F1001\u002F[type]","\u002Ft1\u002Fgame\u002F[type]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
