@@ -1,0 +1,101 @@
+.i1uo4u1w{
+  background:
+    url(loading_bg.png) center / cover no-repeat,
+    linear-gradient(180deg, #FCFEFF 0%, #F2F9FC 55%, #EBF0FB 100%);
+}
+.ivyl3kk{
+  display:block !important;
+}
+body:has(.es63cjf) .ivyl3kk,
+body:has(.e1e96ro7) .ivyl3kk{
+  display:flex !important;
+}
+.ivyl3kk.zsg-force-flex{
+  display:flex !important;
+}
+.snm7qi8{
+  margin-top:50px;
+  margin-left:-1px;
+  transform-origin:top center;
+}
+.sp9uvsf{
+  color: #4d5c85 !important;
+  font-weight:400;
+  font-style:normal;
+  font: 18px Roboto, sans-serif !important;
+  opacity: 1 !important;
+}
+.i1uo4u1w:has(.ivyl3kk > :nth-child(2)),
+.i1uo4u1w:has(.i1y6vqfk){
+  background:linear-gradient(180deg, #FCFEFF 0%, #F2F9FC 55%, #EBF0FB 100%);
+}
+.i1uo4u1w.zsg-plain-bg{
+  background:linear-gradient(180deg, #FCFEFF 0%, #F2F9FC 55%, #EBF0FB 100%);
+}
+.ivyl3kk:has(.i1y6vqfk){
+  display:flex !important;
+  align-items:center;
+  justify-content:center;
+}
+.ivyl3kk.zsg-has-panel{
+  display:flex !important;
+  align-items:center;
+  justify-content:center;
+}
+.ivyl3kk:has(.i1y6vqfk) .snm7qi8{
+  margin-top:-160px;
+  transform:translateY(-91.75px) scale(0.625) !important;
+}
+.ivyl3kk.zsg-has-panel .snm7qi8{
+  margin-top:-160px;
+  transform:translateY(-91.75px) scale(0.625) !important;
+}
+.i1y6vqfk{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin:0 auto;
+  text-align:center;
+  margin-bottom: 20px;
+}
+.i1lzjv2j{
+  color:#293D71 !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  line-height:1.3;
+  /* margin:0 0 16px; */
+  padding:0 !important;
+  margin-top: 30px;
+}
+.i9110n8{
+  color:#4D5C85 !important;
+  font-size:14px !important;
+  font-weight:400 !important;
+  line-height:1.5;
+  /* margin:0 0 36px; */
+  /* padding:0 !important; */
+  padding-top: 12px;
+}
+.i1841yqw{
+  display:flex;
+  justify-content:center;
+  width:100%;
+  margin-top: 23px;
+  padding-top: 0px!important;
+}
+.i8zgnz2{
+  box-sizing:border-box;
+  min-width:110px !important;
+  padding: 8px 15px !important;
+  border:none !important;
+  border-radius:999px !important;
+  color:#fff !important;
+  font-size:15px !important;
+  font-weight:500 !important;
+  font-family: Noto Sans SC !important;
+  line-height:1.2;
+  text-align:center;
+  cursor:pointer;
+  background:linear-gradient(180deg, #78D0FF 0%, #008EFF 100%) !important;
+  box-shadow:0 8px 20px rgba(59,126,255,.28);
+}

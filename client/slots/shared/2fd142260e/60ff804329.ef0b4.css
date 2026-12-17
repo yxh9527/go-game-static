@@ -1,0 +1,60 @@
+
+.gh_vrf_sprite {
+    display:inline-block;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: 1077px 998px;
+    background-image: url(gh_vrf_sprite.png);
+    
+}
+
+
+.gh_vrf_sprite.gh_domain_shadow {
+    width: 379px;
+    min-width: 379px;
+    height: 126px;
+    min-height: 126px;
+    background-position: -198px -801px;
+}
+
+.gh_vrf_sprite.gh_domain_shinny_effect {
+    width: 179px;
+    min-width: 179px;
+    height: 273px;
+    min-height: 273px;
+    background-position: -800px -699px;
+}
+
+.gh_vrf_sprite.gh_magnifier {
+    width: 195px;
+    min-width: 195px;
+    height: 196px;
+    min-height: 196px;
+    background-position: -1px -801px;
+}
+
+.gh_vrf_sprite.gh_shield {
+    width: 276px;
+    min-width: 276px;
+    height: 336px;
+    min-height: 336px;
+    background-position: -800px -361px;
+}
+
+.gh_vrf_sprite.gh_shield_frame_shine {
+    width: 267px;
+    min-width: 267px;
+    height: 358px;
+    min-height: 358px;
+    background-position: -800px -1px;
+}
+
+.gh_vrf_sprite.gh_shine_effect {
+    width: 797px;
+    min-width: 797px;
+    height: 798px;
+    min-height: 798px;
+    background-position: -1px -1px;
+}
+
+

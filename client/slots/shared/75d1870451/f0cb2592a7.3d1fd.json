@@ -1,0 +1,17 @@
+{
+    "CommonRulesShared": {
+        "InGameCurrency": "A moeda do jogo é %{configuredValue}.",
+        "CashWallet": "\"Carteira de Dinheiro\" exibe o dinheiro disponível para aposta.",
+        "WinShownInCash": "Todos os ganhos são exibidos em dinheiro.",
+        "BackAction": "Toque para sair do jogo e volte para a página anterior.",
+        "GameLobbyAction": "Toque para sair do jogo e vá para o Lobby de Jogos PG",
+        "GameHistoryDescription": "Mostra detalhes dos jogos anteriormente jogados. Role para baixo até o final para carregar mais registros.",
+        "GameHistoryActionWithIcon": "Tap<img src='game-rules-sprite game-rules-ic_nav_calender'/>para selecionar as datas dos jogos a serem exibidos no Histórico.",
+        "ReturnToPlayerDescription": "O retorno teórico ao jogador (RTP) para esse jogo é de %{rtpValue}. Esse RTP representa o percentual estatístico de longo prazo das apostas totais no jogo que são pagas como vitórias ao longo do tempo. O valor do RTP é calculado por meio da divisão dos ganhos totais pelas apostas totais a partir de uma simulação de diversas rodadas de jogo.",
+        "AdditionInfoMalfunctionDescription": "O mau funcionamento anula todos os pagamentos e jogadas.",
+        "AdditionInfoInactiveGameSessions": "O jogo retornará automaticamente ao seu estado inicial após ficar inativo por %{dayCount} dias. O progresso e o status de quaisquer jogos de coleção, jogos gratuitos não finalizados, jogos de recursos não finalizados e etc não serão mais mantidos.",
+        "AdditionInfoInactiveGameSessionsHour": "O jogo retornará automaticamente ao seu estado inicial após ficar inativo por %{hourCount} horas. O progresso e o status de quaisquer jogos de coleção, jogos gratuitos não finalizados, jogos de recursos não finalizados e etc não serão mais mantidos.",
+        "AdditionInfoDisputeHistoryDescription": "Em caso de disputas sobre os resultados de jogos, todos os resultados mostrados na página de histórico de jogos são absolutos e finais.",
+        "AdditionInfoInactiveGameSessionsAlternate": "Caso uma rodada de jogo seja interrompida devido à desconexão da rede, a problemas técnicos ou se o jogador sair intencionalmente, a rodada de jogo continuará válida e não será cancelada. A rodada incompleta será reiniciada no ponto de interrupção durante a próxima sessão de jogo do jogador."
+    }
+}

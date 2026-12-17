@@ -1,0 +1,32 @@
+{
+    "CardRulesShared": {
+        "GameInfoTitle": "INFORMAÇÕES DO JOGO",
+        "GeneralGameRulesTitle": "REGRAS GERAIS DO JOGO",
+        "GeneralGameRulesPayout": "Os pagamentos são feitos de acordo com o “Pagamento”.",
+        "GeneralGameRulesWin": "Um prêmio em dinheiro é igual ao valor mostrado em \"Pagamento\" multiplicado pela aposta atual.",
+        "HowToPlayTitle": "COMO JOGAR",
+        "HowToPlayTitleChipIcon": "Toque no ícone da Ficha para selecionar o Tamanho da Aposta.",
+        "MainGameTitle": "JOGO PRINCIPAL",
+        "MainGameDealTitle": "DISTRIBUIR",
+        "MainGameDealAction": "Toque para distribuir a primeira mão com a aposta atual.",
+        "MainGameChipTitle": "FICHA",
+        "MainGameChipAction": "Toque para selecionar o Tamanho da Aposta.",
+        "MainGamePlusTitle": "MAIS",
+        "MainGamePlusAction": "Toque para adicionar o valor do Tamanho da Aposta à aposta atual.",
+        "MainGameMinusTitle": "MENOS",
+        "MainGameMinusAction": "Toque para subtrair o valor do Tamanho da Aposta da aposta atual.",
+        "MainGameSoundTitle": "SOM",
+        "MainGameSoundAction": "Toque para LIGAR ou DESLIGAR o som.",
+        "MainGameBackTitle": "VOLTAR",
+        "MainGameHistoryTitle": "HISTÓRICO",
+        "MainGameSettingTitle": "CONFIGURAÇÕES",
+        "MainGameLobbyTitle": "LOBBY DE JOGOS",
+        "MainGameSettingSound": "Som: Toque para LIGAR ou DESLIGAR o som.",
+        "MainGameSettingVibration": "Vibração: Toque para ATIVAR ou DESATIVAR a vibração (compatível apenas com dispositivos Android)",
+        "MainGameSettingBetLimits": "Limites de Apostas: Toque para alterar os limites de aposta.",
+        "MainGameSettingGameInfo": "Informações sobre o Jogo: Toque para mostrar as regras do jogo e as funções dos botões.",
+        "ReturnToPlayerTitle": "RETORNO AO JOGADOR",
+        "ReturnToPlayerOptimal": "O cálculo é baseado na estratégia de jogo ideal.",
+        "AdditionalInformationTitle": "INFORMAÇÕES ADICIONAIS"
+    }
+}

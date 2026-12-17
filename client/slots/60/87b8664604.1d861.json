@@ -1,0 +1,13 @@
+{
+    "plugins": {
+        "cocos-creator-js": {
+            "version": "v1"
+        },
+        "notify": {
+            "version": "v1"
+        },
+        "login": {
+            "version": "v1"
+        }
+    }
+}

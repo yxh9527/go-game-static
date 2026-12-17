@@ -1,0 +1,10 @@
+.slot_menu {display:inline-block; overflow:hidden; background-repeat: no-repeat;background-image:url(slot_menu.png);}
+
+.ic_chip {width:60px; height:60px; background-position: -111px -1px}
+.ic_close {width:108px; height:108px; background-position: -1px -1px}
+.ic_coupon {width:60px; height:60px; background-position: -111px -63px}
+.ic_free_game {width:60px; height:60px; background-position: -173px -1px}
+.ic_rollover {width:60px; height:60px; background-position: -173px -63px}
+.ic_spin {width:60px; height:60px; background-position: -235px -1px}
+.ic_wallet_open {width:60px; height:60px; background-position: -235px -63px}
+.ic_win {width:60px; height:60px; background-position: -297px -1px}
