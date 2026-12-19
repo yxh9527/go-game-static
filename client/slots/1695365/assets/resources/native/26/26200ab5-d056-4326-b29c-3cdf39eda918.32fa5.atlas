@@ -1,0 +1,713 @@
+
+symbols.png
+size: 2048,943
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+h_angbao
+  rotate: 270
+  xy: 1834, 286
+  size: 179, 209
+  orig: 179, 209
+  offset: 0, 0
+  index: -1
+h_angbao_back
+  rotate: false
+  xy: 1890, 186
+  size: 155, 121
+  orig: 155, 121
+  offset: 0, 0
+  index: -1
+h_angbao_cash_1_back
+  rotate: false
+  xy: 601, 124
+  size: 126, 123
+  orig: 126, 123
+  offset: 0, 0
+  index: -1
+h_angbao_cash_1_front
+  rotate: false
+  xy: 1749, 43
+  size: 122, 107
+  orig: 122, 107
+  offset: 0, 0
+  index: -1
+h_angbao_cash_1_mid
+  rotate: false
+  xy: 1408, 24
+  size: 117, 100
+  orig: 118, 100
+  offset: 1, 0
+  index: -1
+h_angbao_cash_1_shadow
+  rotate: false
+  xy: 4, 200
+  size: 156, 105
+  orig: 156, 105
+  offset: 0, 0
+  index: -1
+h_angbao_cash_2
+  rotate: 270
+  xy: 1626, 152
+  size: 137, 171
+  orig: 137, 171
+  offset: 0, 0
+  index: -1
+h_angbao_cash_2_back
+  rotate: 270
+  xy: 1419, 196
+  size: 144, 176
+  orig: 144, 176
+  offset: 0, 0
+  index: -1
+h_angbao_cash_3
+  rotate: true
+  xy: 728, 75
+  size: 134, 152
+  orig: 134, 152
+  offset: 0, 0
+  index: -1
+h_angbao_cash_4
+  rotate: false
+  xy: 227, 62
+  size: 153, 145
+  orig: 153, 145
+  offset: 0, 0
+  index: -1
+h_angbao_cash_5
+  rotate: true
+  xy: 1800, 109
+  size: 167, 137
+  orig: 167, 137
+  offset: 0, 0
+  index: -1
+h_angbao_cash_shadow
+  rotate: true
+  xy: 1679, 765
+  size: 174, 167
+  orig: 174, 167
+  offset: 0, 0
+  index: -1
+h_angbao_coin_1
+  rotate: false
+  xy: 952, 619
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+h_angbao_coin_1_shadow
+  rotate: false
+  xy: 814, 430
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+h_angbao_coin_2
+  rotate: false
+  xy: 1518, 499
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+h_angbao_coin_2_shadow
+  rotate: true
+  xy: 1219, 615
+  size: 84, 83
+  orig: 84, 83
+  offset: 0, 0
+  index: -1
+h_angbao_shadow
+  rotate: false
+  xy: 1085, 260
+  size: 143, 135
+  orig: 143, 135
+  offset: 0, 0
+  index: -1
+h_coin_L
+  rotate: true
+  xy: 1227, 174
+  size: 122, 141
+  orig: 122, 141
+  offset: 0, 0
+  index: -1
+h_coin_L_inner
+  rotate: false
+  xy: 2006, 887
+  size: 31, 51
+  orig: 31, 51
+  offset: 0, 0
+  index: -1
+h_coin_L_shadow
+  rotate: false
+  xy: 652, 523
+  size: 128, 79
+  orig: 128, 79
+  offset: 0, 0
+  index: -1
+h_coin_R
+  rotate: false
+  xy: 861, 19
+  size: 109, 108
+  orig: 109, 108
+  offset: 0, 0
+  index: -1
+h_coin_R_inner
+  rotate: false
+  xy: 2017, 848
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+h_coin_R_shadow
+  rotate: false
+  xy: 1602, 20
+  size: 112, 63
+  orig: 112, 63
+  offset: 0, 0
+  index: -1
+h_firecracker
+  rotate: 270
+  xy: 1458, 275
+  size: 201, 226
+  orig: 201, 226
+  offset: 0, 0
+  index: -1
+h_firecracker_btm
+  rotate: false
+  xy: 502, 33
+  size: 116, 71
+  orig: 116, 71
+  offset: 0, 0
+  index: -1
+h_firecracker_btm_base
+  rotate: false
+  xy: 467, 25
+  size: 87, 48
+  orig: 87, 48
+  offset: 0, 0
+  index: -1
+h_firecracker_btm_inner
+  rotate: false
+  xy: 311, 15
+  size: 99, 63
+  orig: 100, 63
+  offset: 1, 0
+  index: -1
+h_firecracker_shadow
+  rotate: true
+  xy: 1328, 747
+  size: 192, 160
+  orig: 192, 160
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_1
+  rotate: 270
+  xy: 1220, 11
+  size: 103, 174
+  orig: 109, 174
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_10
+  rotate: true
+  xy: 164, 197
+  size: 104, 156
+  orig: 104, 156
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_2
+  rotate: 270
+  xy: 333, 5
+  size: 112, 186
+  orig: 112, 186
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_3
+  rotate: 270
+  xy: 893, 57
+  size: 132, 184
+  orig: 132, 184
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_4
+  rotate: 270
+  xy: 683, 17
+  size: 119, 178
+  orig: 119, 178
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_5
+  rotate: 270
+  xy: 1560, 86
+  size: 127, 187
+  orig: 128, 187
+  offset: 1, 0
+  index: -1
+h_firecracker_shine_6
+  rotate: true
+  xy: 521, 39
+  size: 124, 172
+  orig: 124, 172
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_7
+  rotate: false
+  xy: 430, 76
+  size: 126, 180
+  orig: 126, 180
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_8
+  rotate: false
+  xy: 99, 25
+  size: 114, 168
+  orig: 114, 168
+  offset: 0, 0
+  index: -1
+h_firecracker_shine_9
+  rotate: 270
+  xy: 1230, 51
+  size: 133, 163
+  orig: 133, 163
+  offset: 0, 0
+  index: -1
+h_firecracker_wick
+  rotate: false
+  xy: 210, 138
+  size: 81, 55
+  orig: 81, 55
+  offset: 0, 0
+  index: -1
+h_ingot
+  rotate: 180
+  xy: 814, 295
+  size: 267, 129
+  orig: 267, 129
+  offset: 0, 0
+  index: -1
+h_ingot_coin_1
+  rotate: true
+  xy: 1928, 66
+  size: 115, 116
+  orig: 115, 116
+  offset: 0, 0
+  index: -1
+h_ingot_coin_1_inner
+  rotate: false
+  xy: 2006, 818
+  size: 33, 40
+  orig: 34, 41
+  offset: 1, 0
+  index: -1
+h_ingot_coin_1_shadow
+  rotate: false
+  xy: 1082, 59
+  size: 134, 67
+  orig: 134, 67
+  offset: 0, 0
+  index: -1
+h_ingot_coin_2
+  rotate: false
+  xy: 1566, 648
+  size: 84, 73
+  orig: 84, 73
+  offset: 0, 0
+  index: -1
+h_ingot_coin_2_inner
+  rotate: false
+  xy: 2002, 727
+  size: 36, 23
+  orig: 36, 23
+  offset: 0, 0
+  index: -1
+h_ingot_coin_2_shadow
+  rotate: false
+  xy: 170, 19
+  size: 104, 45
+  orig: 104, 45
+  offset: 0, 0
+  index: -1
+h_ingot_coin_3
+  rotate: false
+  xy: 1260, 550
+  size: 88, 61
+  orig: 88, 61
+  offset: 0, 0
+  index: -1
+h_ingot_coin_3_inner
+  rotate: false
+  xy: 2005, 747
+  size: 37, 21
+  orig: 37, 23
+  offset: 0, 0
+  index: -1
+h_ingot_coin_3_shadow
+  rotate: false
+  xy: 1027, 704
+  size: 105, 39
+  orig: 105, 39
+  offset: 0, 0
+  index: -1
+h_ingot_coin_4
+  rotate: false
+  xy: 4, 26
+  size: 92, 55
+  orig: 92, 55
+  offset: 0, 0
+  index: -1
+h_ingot_coin_4_inner
+  rotate: false
+  xy: 1484, 730
+  size: 41, 17
+  orig: 41, 17
+  offset: 0, 0
+  index: -1
+h_ingot_coin_4_shadow
+  rotate: false
+  xy: 1867, 14
+  size: 108, 48
+  orig: 108, 48
+  offset: 0, 0
+  index: -1
+h_ingot_coin_5
+  rotate: false
+  xy: 1906, 464
+  size: 77, 43
+  orig: 77, 43
+  offset: 0, 0
+  index: -1
+h_ingot_coin_5_shadow
+  rotate: false
+  xy: 790, 688
+  size: 92, 49
+  orig: 92, 49
+  offset: 0, 0
+  index: -1
+h_ingot_front
+  rotate: false
+  xy: 1306, 560
+  size: 272, 184
+  orig: 272, 184
+  offset: 0, 0
+  index: -1
+h_ingot_shadow
+  rotate: false
+  xy: 338, 629
+  size: 246, 108
+  orig: 246, 108
+  offset: 0, 0
+  index: -1
+h_ingot_shine_1
+  rotate: false
+  xy: 898, 682
+  size: 125, 257
+  orig: 125, 257
+  offset: 0, 0
+  index: -1
+h_ingot_shine_2
+  rotate: false
+  xy: 531, 741
+  size: 180, 198
+  orig: 180, 198
+  offset: 0, 0
+  index: -1
+h_ingot_shine_3
+  rotate: false
+  xy: 715, 741
+  size: 179, 198
+  orig: 179, 198
+  offset: 0, 0
+  index: -1
+h_ingot_shine_4
+  rotate: true
+  xy: 588, 606
+  size: 131, 198
+  orig: 131, 198
+  offset: 0, 0
+  index: -1
+h_ingot_shine_5
+  rotate: false
+  xy: 1027, 747
+  size: 162, 192
+  orig: 162, 192
+  offset: 0, 0
+  index: -1
+h_ingot_shine_6
+  rotate: false
+  xy: 1850, 760
+  size: 152, 179
+  orig: 152, 179
+  offset: 0, 0
+  index: -1
+h_ingot_shine_7
+  rotate: false
+  xy: 1833, 598
+  size: 165, 158
+  orig: 165, 158
+  offset: 0, 0
+  index: -1
+h_ingot_sparkle_1
+  rotate: false
+  xy: 1906, 510
+  size: 135, 84
+  orig: 135, 84
+  offset: 0, 0
+  index: -1
+h_ingot_sparkle_2
+  rotate: true
+  xy: 1371, 124
+  size: 101, 108
+  orig: 101, 108
+  offset: 0, 0
+  index: -1
+h_ingot_sparkle_3
+  rotate: true
+  xy: 1654, 606
+  size: 155, 175
+  orig: 155, 175
+  offset: 0, 0
+  index: -1
+h_ingot_sparkle_4
+  rotate: false
+  xy: 1689, 274
+  size: 136, 158
+  orig: 136, 158
+  offset: 0, 0
+  index: -1
+h_ingot_top
+  rotate: false
+  xy: 324, 169
+  size: 163, 110
+  orig: 163, 111
+  offset: 0, 1
+  index: -1
+h_lantern
+  rotate: true
+  xy: 1492, 720
+  size: 219, 182
+  orig: 219, 182
+  offset: 0, 0
+  index: -1
+h_lantern_btm
+  rotate: false
+  xy: 1585, 618
+  size: 66, 28
+  orig: 71, 28
+  offset: 4, 0
+  index: -1
+h_lantern_glow
+  rotate: false
+  xy: 4, 633
+  size: 330, 306
+  orig: 330, 306
+  offset: 0, 0
+  index: -1
+h_lantern_glow_center
+  rotate: false
+  xy: 338, 750
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1
+h_lantern_shadow
+  rotate: true
+  xy: 1193, 703
+  size: 236, 131
+  orig: 236, 131
+  offset: 0, 0
+  index: -1
+h_lantern_tassel
+  rotate: false
+  xy: 1276, 473
+  size: 68, 73
+  orig: 68, 73
+  offset: 0, 0
+  index: -1
+h_lantern_top
+  rotate: false
+  xy: 1173, 25
+  size: 86, 42
+  orig: 86, 42
+  offset: 0, 0
+  index: -1
+h_ribbon
+  rotate: 180
+  xy: 490, 228
+  size: 204, 203
+  orig: 204, 203
+  offset: 0, 0
+  index: -1
+h_ribbon_bead
+  rotate: false
+  xy: 1636, 905
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+h_ribbon_shadow
+  rotate: false
+  xy: 1027, 561
+  size: 188, 138
+  orig: 188, 138
+  offset: 0, 0
+  index: -1
+h_ribbon_tassel
+  rotate: false
+  xy: 952, 577
+  size: 64, 39
+  orig: 64, 39
+  offset: 0, 0
+  index: -1
+h_ribbon_tassel_top
+  rotate: false
+  xy: 2006, 800
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+ps_vfx_d_angbao_add/ps_vfx_d_angbao_add_00
+  rotate: true
+  xy: 955, 161
+  size: 142, 141
+  orig: 147, 147
+  offset: 3, 2
+  index: -1
+ps_vfx_d_coin_add/ps_vfx_d_coin_add_00
+  rotate: 270
+  xy: 1483, 72
+  size: 132, 124
+  orig: 137, 130
+  offset: 3, 4
+  index: -1
+ps_vfx_d_firecracker_add/ps_vfx_d_firecracker_add_00
+  rotate: false
+  xy: 834, 155
+  size: 125, 146
+  orig: 129, 150
+  offset: 1, 2
+  index: -1
+ps_vfx_d_ingot_add/ps_vfx_d_ingot_add_00
+  rotate: 180
+  xy: 698, 212
+  size: 151, 143
+  orig: 156, 148
+  offset: 3, 2
+  index: -1
+ps_vfx_d_lantern_add/ps_vfx_d_lantern_add_00
+  rotate: true
+  xy: 1098, 130
+  size: 126, 140
+  orig: 131, 146
+  offset: 3, 3
+  index: -1
+ps_vfx_d_ribbon_add/ps_vfx_d_ribbon_add_00
+  rotate: true
+  xy: 4, 80
+  size: 117, 143
+  orig: 124, 150
+  offset: 3, 3
+  index: -1
+sparkler/sparkler_00
+  rotate: false
+  xy: 790, 520
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_01
+  rotate: false
+  xy: 4, 471
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_02
+  rotate: false
+  xy: 166, 471
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_03
+  rotate: false
+  xy: 328, 467
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_04
+  rotate: false
+  xy: 1356, 462
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_05
+  rotate: false
+  xy: 490, 444
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_06
+  rotate: false
+  xy: 1582, 444
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_07
+  rotate: false
+  xy: 1744, 436
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_08
+  rotate: false
+  xy: 952, 399
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_09
+  rotate: false
+  xy: 1114, 399
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_10
+  rotate: false
+  xy: 652, 358
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_11
+  rotate: false
+  xy: 4, 309
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_12
+  rotate: false
+  xy: 166, 305
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_13
+  rotate: false
+  xy: 1276, 300
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+sparkler/sparkler_14
+  rotate: false
+  xy: 328, 282
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1

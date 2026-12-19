@@ -1,0 +1,342 @@
+
+specials.webp
+size: 2001,856
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s_wild_body
+  rotate: true
+  xy: 2, 487
+  size: 367, 970
+  orig: 367, 970
+  offset: 0, 0
+  index: -1
+s_wild_body_lower
+  rotate: false
+  xy: 965, 245
+  size: 333, 158
+  orig: 333, 169
+  offset: 0, 0
+  index: -1
+s_wild_cap
+  rotate: false
+  xy: 1639, 287
+  size: 183, 116
+  orig: 183, 116
+  offset: 0, 0
+  index: -1
+s_wild_cap_back
+  rotate: true
+  xy: 1536, 103
+  size: 179, 93
+  orig: 179, 93
+  offset: 0, 0
+  index: -1
+s_wild_cap_rim
+  rotate: true
+  xy: 1899, 438
+  size: 175, 60
+  orig: 175, 60
+  offset: 0, 0
+  index: -1
+s_wild_eye_L
+  rotate: false
+  xy: 1709, 28
+  size: 48, 61
+  orig: 48, 61
+  offset: 0, 0
+  index: -1
+s_wild_eye_R
+  rotate: false
+  xy: 1764, 222
+  size: 58, 61
+  orig: 58, 61
+  offset: 0, 0
+  index: -1
+s_wild_eyebrow_L
+  rotate: false
+  xy: 1963, 419
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+s_wild_eyebrow_R
+  rotate: false
+  xy: 1628, 34
+  size: 77, 55
+  orig: 77, 55
+  offset: 0, 0
+  index: -1
+s_wild_eyelid_L
+  rotate: true
+  xy: 1723, 136
+  size: 33, 37
+  orig: 34, 37
+  offset: 1, 0
+  index: -1
+s_wild_eyelid_R
+  rotate: false
+  xy: 1355, 13
+  size: 84, 70
+  orig: 86, 73
+  offset: 0, 0
+  index: -1
+s_wild_eyewhite_L
+  rotate: false
+  xy: 1764, 158
+  size: 57, 60
+  orig: 57, 60
+  offset: 0, 0
+  index: -1
+s_wild_eyewhite_R
+  rotate: true
+  xy: 1536, 2
+  size: 97, 88
+  orig: 97, 89
+  offset: 0, 1
+  index: -1
+s_wild_head
+  rotate: true
+  xy: 1172, 8
+  size: 233, 129
+  orig: 234, 129
+  offset: 0, 0
+  index: -1
+s_wild_jaw
+  rotate: true
+  xy: 802, 272
+  size: 211, 159
+  orig: 211, 160
+  offset: 0, 0
+  index: -1
+s_wild_jaw_L
+  rotate: false
+  xy: 1723, 173
+  size: 37, 110
+  orig: 37, 110
+  offset: 0, 0
+  index: -1
+s_wild_mic
+  rotate: false
+  xy: 1826, 240
+  size: 117, 163
+  orig: 117, 163
+  offset: 0, 0
+  index: -1
+s_wild_mic_stand
+  rotate: true
+  xy: 2, 221
+  size: 262, 796
+  orig: 263, 798
+  offset: 0, 2
+  index: -1
+s_wild_mic_stand_front
+  rotate: true
+  xy: 1633, 93
+  size: 38, 105
+  orig: 38, 105
+  offset: 0, 0
+  index: -1
+s_wild_mouth
+  rotate: false
+  xy: 1826, 109
+  size: 144, 127
+  orig: 144, 128
+  offset: 0, 1
+  index: -1
+s_wild_mouth_L
+  rotate: false
+  xy: 1963, 460
+  size: 31, 68
+  orig: 31, 69
+  offset: 0, 0
+  index: -1
+s_wild_mouth_R
+  rotate: true
+  xy: 1443, 20
+  size: 63, 85
+  orig: 63, 85
+  offset: 0, 0
+  index: -1
+s_wild_mouth_top
+  rotate: false
+  xy: 1899, 413
+  size: 60, 21
+  orig: 65, 22
+  offset: 0, 0
+  index: -1
+s_wild_tail
+  rotate: false
+  xy: 893, 3
+  size: 275, 238
+  orig: 275, 238
+  offset: 0, 0
+  index: -1
+s_wild_tail_tip
+  rotate: false
+  xy: 1305, 87
+  size: 227, 195
+  orig: 227, 195
+  offset: 0, 0
+  index: -1
+s_wild_tongue
+  rotate: true
+  xy: 1633, 135
+  size: 147, 86
+  orig: 147, 86
+  offset: 0, 0
+  index: -1
+s_wild_txt
+  rotate: false
+  xy: 1302, 286
+  size: 333, 117
+  orig: 334, 117
+  offset: 0, 0
+  index: -1
+s_wild_txt_glow
+  rotate: false
+  xy: 463, 6
+  size: 426, 211
+  orig: 426, 211
+  offset: 0, 0
+  index: -1
+sparkle
+  rotate: false
+  xy: 1963, 532
+  size: 36, 36
+  orig: 38, 38
+  offset: 1, 1
+  index: -1
+spawn_00
+  rotate: true
+  xy: 1439, 407
+  size: 206, 456
+  orig: 206, 456
+  offset: 0, 0
+  index: -1
+spawn_01
+  rotate: true
+  xy: 2, 9
+  size: 208, 457
+  orig: 208, 457
+  offset: 0, 0
+  index: -1
+spawn_02
+  rotate: true
+  xy: 976, 407
+  size: 221, 459
+  orig: 221, 459
+  offset: 0, 0
+  index: -1
+spawn_03
+  rotate: true
+  xy: 1505, 617
+  size: 237, 482
+  orig: 237, 482
+  offset: 0, 0
+  index: -1
+spawn_04
+  rotate: true
+  xy: 976, 632
+  size: 222, 525
+  orig: 222, 525
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_01
+  rotate: false
+  xy: 889, 247
+  size: 17, 21
+  orig: 18, 22
+  offset: 0, 1
+  index: -1
+wild_txt_shine/wild_txt_shine_02
+  rotate: false
+  xy: 1963, 572
+  size: 36, 41
+  orig: 37, 42
+  offset: 0, 1
+  index: -1
+wild_txt_shine/wild_txt_shine_03
+  rotate: true
+  xy: 1829, 10
+  size: 45, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_04
+  rotate: true
+  xy: 1772, 88
+  size: 66, 46
+  orig: 66, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_05
+  rotate: true
+  xy: 1947, 331
+  size: 78, 46
+  orig: 78, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_06
+  rotate: true
+  xy: 1305, 2
+  size: 81, 46
+  orig: 82, 46
+  offset: 1, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_07
+  rotate: false
+  xy: 1761, 38
+  size: 64, 46
+  orig: 64, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_08
+  rotate: false
+  xy: 1829, 59
+  size: 71, 46
+  orig: 72, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_09
+  rotate: false
+  xy: 802, 222
+  size: 83, 46
+  orig: 85, 46
+  offset: 1, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_10
+  rotate: true
+  xy: 1947, 252
+  size: 75, 46
+  orig: 75, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_11
+  rotate: false
+  xy: 1904, 59
+  size: 59, 46
+  orig: 59, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_12
+  rotate: true
+  xy: 1879, 13
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_13
+  rotate: false
+  xy: 1742, 93
+  size: 26, 39
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+wild_txt_shine/wild_txt_shine_14
+  rotate: true
+  xy: 1439, 618
+  size: 10, 13
+  orig: 10, 15
+  offset: 0, 1
+  index: -1

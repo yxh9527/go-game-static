@@ -1,0 +1,258 @@
+
+ui_avatar_snake_fg_SD.webp
+size: 332,851
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+excited/excited_fg_006
+  rotate: true
+  xy: 216, 508
+  size: 100, 103
+  orig: 100, 103
+  offset: 0, 0
+  index: -1
+excited/excited_fg_007
+  rotate: true
+  xy: 2, 643
+  size: 101, 103
+  orig: 101, 103
+  offset: 0, 0
+  index: -1
+excited/excited_fg_008
+  rotate: true
+  xy: 109, 540
+  size: 101, 103
+  orig: 101, 103
+  offset: 0, 0
+  index: -1
+excited/excited_fg_009
+  rotate: true
+  xy: 2, 538
+  size: 101, 103
+  orig: 101, 103
+  offset: 0, 0
+  index: -1
+excited/excited_fg_010
+  rotate: true
+  xy: 123, 645
+  size: 101, 108
+  orig: 101, 108
+  offset: 0, 0
+  index: -1
+excited/excited_fg_011
+  rotate: true
+  xy: 2, 748
+  size: 101, 117
+  orig: 101, 117
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_001
+  rotate: true
+  xy: 123, 750
+  size: 99, 118
+  orig: 99, 118
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_002
+  rotate: false
+  xy: 2, 207
+  size: 84, 98
+  orig: 84, 98
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_003
+  rotate: false
+  xy: 2, 110
+  size: 83, 93
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_004
+  rotate: false
+  xy: 2, 429
+  size: 94, 105
+  orig: 94, 105
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_005
+  rotate: true
+  xy: 180, 322
+  size: 93, 105
+  orig: 93, 105
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_006
+  rotate: false
+  xy: 90, 202
+  size: 82, 95
+  orig: 82, 95
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_007
+  rotate: true
+  xy: 79, 27
+  size: 68, 83
+  orig: 68, 83
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_008
+  rotate: true
+  xy: 176, 157
+  size: 78, 98
+  orig: 78, 98
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_009
+  rotate: false
+  xy: 89, 99
+  size: 76, 99
+  orig: 76, 99
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_010
+  rotate: true
+  xy: 199, 419
+  size: 85, 115
+  orig: 85, 115
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_011
+  rotate: false
+  xy: 91, 301
+  size: 85, 115
+  orig: 85, 115
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_012
+  rotate: false
+  xy: 245, 733
+  size: 85, 116
+  orig: 85, 116
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_013
+  rotate: false
+  xy: 2, 309
+  size: 85, 116
+  orig: 85, 116
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_014
+  rotate: false
+  xy: 109, 420
+  size: 86, 116
+  orig: 86, 116
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_015
+  rotate: false
+  xy: 235, 612
+  size: 86, 117
+  orig: 86, 117
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_016
+  rotate: true
+  xy: 169, 79
+  size: 74, 100
+  orig: 74, 100
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_017
+  rotate: true
+  xy: 166, 11
+  size: 64, 83
+  orig: 64, 83
+  offset: 0, 0
+  index: -1
+excited_exit/excited_exit_fg_018
+  rotate: false
+  xy: 273, 71
+  size: 53, 67
+  orig: 53, 67
+  offset: 0, 0
+  index: -1
+excited_idle_eye_L
+  rotate: true
+  xy: 289, 301
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+excited_idle_eye_R
+  rotate: true
+  xy: 286, 49
+  size: 18, 28
+  orig: 18, 28
+  offset: 0, 0
+  index: -1
+excited_idle_eyebrow_L
+  rotate: false
+  xy: 79, 4
+  size: 38, 19
+  orig: 38, 19
+  offset: 0, 0
+  index: -1
+excited_idle_eyebrow_R
+  rotate: false
+  xy: 216, 618
+  size: 13, 23
+  orig: 13, 23
+  offset: 0, 0
+  index: -1
+excited_idle_eyelid_L
+  rotate: false
+  xy: 289, 332
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+excited_idle_eyelid_R
+  rotate: true
+  xy: 253, 49
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1
+excited_idle_eyewhite_L
+  rotate: true
+  xy: 289, 373
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+excited_idle_eyewhite_R
+  rotate: true
+  xy: 121, 2
+  size: 21, 32
+  orig: 21, 32
+  offset: 0, 0
+  index: -1
+excited_idle_head
+  rotate: true
+  xy: 2, 4
+  size: 102, 73
+  orig: 102, 73
+  offset: 0, 0
+  index: -1
+excited_idle_jaw
+  rotate: false
+  xy: 180, 239
+  size: 99, 79
+  orig: 99, 79
+  offset: 0, 0
+  index: -1
+excited_idle_tongue
+  rotate: true
+  xy: 283, 233
+  size: 64, 46
+  orig: 64, 46
+  offset: 0, 0
+  index: -1
+snake_avatar_mic
+  rotate: true
+  xy: 278, 142
+  size: 87, 52
+  orig: 87, 52
+  offset: 0, 0
+  index: -1
