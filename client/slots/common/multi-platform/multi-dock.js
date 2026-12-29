@@ -538,10 +538,11 @@
         saveState(state);
     }
 
-    function apiHostFromHost(hostname, protocol) {
-        var parts = String(hostname || '').split('.').filter(Boolean);
-        if (parts.length < 2) return '';
-        return (protocol || 'https:') + '//api.' + parts.slice(-2).join('.');
+    // API 入口由入口页脚本写入；未注入时回退到当前同源。
+    function slotApiEndpoint() {
+        var configured = window.__GOGAME_SLOTS_API_ORIGIN__;
+        if (configured) return String(configured).replace(/\/+$/, '');
+        return location.origin;
     }
 
     function runnerUrl(game) {
@@ -557,8 +558,7 @@
         out.searchParams.set('interval', String(SPIN_MS));
         // 一律 pause 加载，避免未显示多台就后台转；开转只走 postMessage
         out.searchParams.set('pause', '1');
-        var apiHost = apiHostFromHost(location.hostname, location.protocol);
-        if (apiHost) out.searchParams.set('apiHost', apiHost);
+        out.searchParams.set('apiHost', slotApiEndpoint());
         return out.toString();
     }
 
@@ -1798,11 +1798,7 @@
             // console.log('[multiPlatform] GameList 缺少参数', { atk: atk, tid: tid });
             return null;
         }
-        var apiHost = apiHostFromHost(location.hostname, location.protocol);
-        if (!apiHost) {
-            // console.log('[multiPlatform] GameList 无法解析接口域名');
-            return null;
-        }
+        var apiHost = slotApiEndpoint();
         var url = apiHost + '/web-api/auth/session/v2/GameList';
         var body = new URLSearchParams();
         body.set('tid', tid);
@@ -1868,8 +1864,7 @@
         if (!ops) throw new Error('缺少 ops');
         var gameAlias = String(alias || '');
         if (!gameAlias || !GAME_IDS[gameAlias]) throw new Error('无效游戏别名');
-        var apiHost = apiHostFromHost(location.hostname, location.protocol);
-        if (!apiHost) throw new Error('无法解析接口域名');
+        var apiHost = slotApiEndpoint();
         var url = apiHost + '/web-api/auth/session/v2/GameUrl';
         var body = new URLSearchParams();
         body.set('atk', ops);
