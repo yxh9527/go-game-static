@@ -122,60 +122,44 @@
     restore();
   }
 
-  function installDemoDialogGuard() {
-    function normalized(value) {
-      return String(value || "").replace(/\s+/g, " ").trim();
-    }
-    function isDemoDialog(holder) {
-      var message = holder.querySelector(".message");
-      if (!message) return false;
-      var text = normalized(message.textContent);
-      if (!text) return false;
-      var expected = [];
-      try {
-        var i18n = window.shell && window.shell.I18n;
-        if (i18n && typeof i18n.t === "function") expected.push(normalized(i18n.t("General.DemoMessage")));
-        if (i18n && i18n.phrases) expected.push(normalized(i18n.phrases["General.DemoMessage"]));
-      } catch (e) {}
-      for (var i = 0; i < expected.length; i++)
-        if (expected[i] && text === expected[i]) return true;
-      return /\u6b63\u5904\u4e8e\u8bd5\u73a9\u6a21\u5f0f|playing in demo mode/i.test(text);
-    }
-    function dismiss(holder) {
-      if (!holder || holder.__slotsDemoDismissed || !isDemoDialog(holder)) return;
-      holder.__slotsDemoDismissed = true;
-      holder.style.setProperty("display", "none", "important");
-      var block = holder.previousElementSibling;
-      if (block && block.classList && block.classList.contains("ui_block"))
-        block.style.setProperty("display", "none", "important");
-      var button = holder.querySelector(".btn_content .button") || holder.querySelector(".button");
-      if (!button) return;
-      window.__slotsDemoGuardDismissed = (window.__slotsDemoGuardDismissed || 0) + 1;
-      var attempts = 0;
-      function clickContinue() {
-        if (!document.documentElement.contains(holder)) return;
-        try { button.click(); } catch (e) {}
-        if (document.documentElement.contains(holder) && attempts++ < 20) setTimeout(clickContinue, 50);
+  function isDemoMessage(value) {
+    var text = String(value || "").replace(/\s+/g, " ").trim();
+    if (!text) return false;
+    try {
+      var i18n = window.shell && window.shell.I18n;
+      if (i18n && typeof i18n.t === "function") {
+        var expected = String(i18n.t("General.DemoMessage") || "").replace(/\s+/g, " ").trim();
+        if (expected && text === expected) return true;
       }
-      setTimeout(clickContinue, 0);
-    }
-    function check() {
-      var holders = document.querySelectorAll(".alert_holder");
-      for (var i = 0; i < holders.length; i++) dismiss(holders[i]);
-    }
-    function start() {
-      if (!document.documentElement) {
-        setTimeout(start, 0);
-        return;
+      if (i18n && i18n.phrases) {
+        var phrase = String(i18n.phrases["General.DemoMessage"] || "").replace(/\s+/g, " ").trim();
+        if (phrase && text === phrase) return true;
       }
-      try {
-        new MutationObserver(check).observe(document.documentElement, { childList: true, subtree: true });
-      } catch (e) {}
-      check();
-    }
-    start();
+    } catch (e) {}
+    return /\u6b63\u5904\u4e8e\u8bd5\u73a9\u6a21\u5f0f|playing in demo mode/i.test(text);
   }
-  installDemoDialogGuard();
+
+  function guardGameContext() {
+    var shell = window.shell;
+    if (!shell || typeof shell.getGameContext !== "function") return false;
+    var context;
+    try { context = shell.getGameContext(); } catch (e) { return false; }
+    if (!context || typeof context.emit !== "function") return false;
+    if (context.emit.__slotsDemoEmitGuarded) return true;
+    var emit = context.emit;
+    var wrapped = function (type, payload, done) {
+      if (type === "Alert.Show" && typeof done === "function" && isDemoMessage(payload && payload.content)) {
+        window.__slotsDemoGuardDismissed = (window.__slotsDemoGuardDismissed || 0) + 1;
+        setTimeout(function () {
+          try { done({ response: 0 }); } catch (e) {}
+        }, 0);
+        return undefined;
+      }
+      return emit.apply(this, arguments);
+    };
+    wrapped.__slotsDemoEmitGuarded = true;
+    try { context.emit = wrapped; return true; } catch (e) { return false; }
+  }
 
   var timer = setInterval(function () {
     try {
@@ -185,9 +169,10 @@
       if (event) guardEmitter(event);
       if (shell && shell.WebAudio && shell.WebAudio.prototype) lockMethod(shell.WebAudio.prototype, "play");
       if (cc && cc.Node) protectCocos();
+      var contextGuarded = guardGameContext();
       // 事件总线与全部 Cocos 目标就绪并锁定后停止轮询，不再常驻定时器；
       // 仅当有目标无法用 accessor 锁定（不可配置）时才保留低频恢复兜底。
-      if (event && cc && cc.Node && cc.renderer && cc.Scheduler && cc.Spawn && cc.Sequence &&
+      if (event && contextGuarded && cc && cc.Node && cc.renderer && cc.Scheduler && cc.Spawn && cc.Sequence &&
           cc.view && cc.Animation && cc.ActionInterval) {
         clearInterval(timer);
         window.__slotsPoisonGuardDone = true;
