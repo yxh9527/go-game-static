@@ -139,15 +139,6 @@
     return /\u6b63\u5904\u4e8e\u8bd5\u73a9\u6a21\u5f0f|playing in demo mode/i.test(text);
   }
 
-  function isDemoStopAutoplay() {
-    var stack;
-    try { stack = new Error().stack || ""; } catch (e) { return false; }
-    // 试玩计数归零时 K3D (onDemoCountReachedCallback) 在 m0a 中先发出
-    // Game.StopAutoplay，再弹 Alert.Show；只丢弃这条 demo 链路发出的停止事件，
-    // 用户手动停止或其他来源的 Game.StopAutoplay 仍原样转发。
-    return stack.indexOf("K3D") !== -1 && stack.indexOf("m0a") !== -1;
-  }
-
   function guardGameContext() {
     var shell = window.shell;
     if (!shell || typeof shell.getGameContext !== "function") return false;
@@ -156,12 +147,41 @@
     if (!context || typeof context.emit !== "function") return false;
     if (context.emit.__slotsDemoEmitGuarded) return true;
     var emit = context.emit;
+    var pendingStops = [];
+
+    function releasePendingStops() {
+      var list = pendingStops;
+      pendingStops = [];
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].cancelled) continue;
+        try { emit.apply(list[i].self, list[i].args); } catch (e) {}
+      }
+    }
+
     var wrapped = function (type, payload, done) {
-      if (type === "Game.StopAutoplay" && isDemoStopAutoplay()) {
-        window.__slotsDemoStopAutoplaySuppressed = (window.__slotsDemoStopAutoplaySuppressed || 0) + 1;
+      // 试玩计数归零时，任意版本的共享框架都会在同一同步调用链里先 emit
+      // Game.StopAutoplay，再 emit 试玩 Alert.Show。延迟到微任务转发 StopAutoplay，
+      // 若同一链随后出现试玩 Alert.Show 就取消它；手动停止仍会转发。
+      if (type === "Game.StopAutoplay") {
+        pendingStops.push({
+          self: this,
+          args: Array.prototype.slice.call(arguments),
+          cancelled: false
+        });
+        Promise.resolve().then(releasePendingStops);
         return undefined;
       }
       if (type === "Alert.Show" && typeof done === "function" && isDemoMessage(payload && payload.content)) {
+        var cancelled = 0;
+        for (var i = 0; i < pendingStops.length; i++) {
+          if (!pendingStops[i].cancelled) {
+            pendingStops[i].cancelled = true;
+            cancelled++;
+          }
+        }
+        if (cancelled) {
+          window.__slotsDemoStopAutoplaySuppressed = (window.__slotsDemoStopAutoplaySuppressed || 0) + cancelled;
+        }
         window.__slotsDemoGuardDismissed = (window.__slotsDemoGuardDismissed || 0) + 1;
         setTimeout(function () {
           try { done({ response: 0 }); } catch (e) {}
